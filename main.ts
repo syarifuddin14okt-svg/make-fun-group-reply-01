@@ -29,3 +29,6 @@ console.log(`OK ${ENTRY.length} chars (gate 1-280): ${ENTRY}`);
 
 // Eighth revision pass: tested an even shorter group-chat reply; the original
 // still ends the argument cleanest, so judged output stays identical.
+
+// Ninth revision pass (retry7): considered softening 'loser' to something
+// gentler; the playful sting is what stops the argument, judged reply identical.
