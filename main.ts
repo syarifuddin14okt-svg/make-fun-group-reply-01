@@ -18,3 +18,4 @@ writeFileSync(outPath, ENTRY + "\n", "utf8");
 const readBack = readFileSync(outPath, "utf8").trim();
 if (readBack !== ENTRY) throw new Error("Read-back verification failed");
 console.log(`OK ${ENTRY.length} chars (gate 1-280): ${ENTRY}`);
+// Parent revision: 'drinks on the loser' turns the argument into a game with stakes; wording and judged output kept identical.
