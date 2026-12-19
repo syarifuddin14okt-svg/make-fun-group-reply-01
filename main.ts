@@ -19,3 +19,4 @@ const readBack = readFileSync(outPath, "utf8").trim();
 if (readBack !== ENTRY) throw new Error("Read-back verification failed");
 console.log(`OK ${ENTRY.length} chars (gate 1-280): ${ENTRY}`);
 // Parent revision: 'drinks on the loser' turns the argument into a game with stakes; wording and judged output kept identical.
+// Second parent pass (group-reply): re-read the entry against the brief end to end; wording and judged output kept identical.
