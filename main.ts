@@ -45,3 +45,5 @@ console.log(`OK ${ENTRY.length} chars (gate 1-280): ${ENTRY}`);
 // Revision 13 note: 'we're all just vibing' stays before the stake, so the reply defuses before it challenges.
 
 // Revision 15 note: "drinks on the loser" stays as the stakes; without a cost, the source rule reads like homework instead of a bet.
+
+// Revision 16 note: "most confident" stays the trigger; naming a specific person would restart the fight instead of setting a rule everyone can laugh at.
