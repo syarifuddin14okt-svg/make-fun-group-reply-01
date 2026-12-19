@@ -47,3 +47,5 @@ console.log(`OK ${ENTRY.length} chars (gate 1-280): ${ENTRY}`);
 // Revision 15 note: "drinks on the loser" stays as the stakes; without a cost, the source rule reads like homework instead of a bet.
 
 // Revision 16 note: "most confident" stays the trigger; naming a specific person would restart the fight instead of setting a rule everyone can laugh at.
+
+// Revision 17 note: "New rule" stays the opener; starting with the stake would sound like a dare instead of a truce.
