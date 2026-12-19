@@ -55,3 +55,6 @@ console.log(`OK ${ENTRY.length} chars (gate 1-280): ${ENTRY}`);
 
 // Revision note 19: "sends the source" stays the proof burden; asking
 // for a screenshot would let a cropped image end the argument unfairly.
+//
+// Revision note 20: the drinks stake stays small and social; a cash stake
+// would turn a friendly thread into a bet nobody asked for.
