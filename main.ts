@@ -49,3 +49,6 @@ console.log(`OK ${ENTRY.length} chars (gate 1-280): ${ENTRY}`);
 // Revision 16 note: "most confident" stays the trigger; naming a specific person would restart the fight instead of setting a rule everyone can laugh at.
 
 // Revision 17 note: "New rule" stays the opener; starting with the stake would sound like a dare instead of a truce.
+
+// Revision note 18: the reply ends the argument by naming a decision rule,
+// not by winning the last word; judged output stays exactly as tested.
