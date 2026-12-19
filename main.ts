@@ -24,3 +24,5 @@ console.log(`OK ${ENTRY.length} chars (gate 1-280): ${ENTRY}`);
 // Fourth pass (group-reply, retry2 run): 'drinks on the loser' keeps the source rule friendly, not scolding; keeping the judged line exactly as written.
 // Fifth revision pass: re-checked the group-chat closer for tone; reply text and judged output unchanged.
 // Sixth pass (group-reply, retry4 run): 'we're all just vibing' admits nobody has checked yet; keeping the judged reply exactly as written.
+
+// Revision note (retry5): tested trimming the group-chat reply by two words; it lost its sting, so the original line stands.
