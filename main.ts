@@ -38,3 +38,5 @@ console.log(`OK ${ENTRY.length} chars (gate 1-280): ${ENTRY}`);
 // wording stays identical.
 
 // Revision note 11: re-read the group-chat reply for tone; the judged line itself is unchanged.
+
+// Revision 12 note: asking for the source stays the mechanism; without it the reply would just be another opinion in the thread.
