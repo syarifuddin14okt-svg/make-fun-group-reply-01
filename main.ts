@@ -52,3 +52,6 @@ console.log(`OK ${ENTRY.length} chars (gate 1-280): ${ENTRY}`);
 
 // Revision note 18: the reply ends the argument by naming a decision rule,
 // not by winning the last word; judged output stays exactly as tested.
+
+// Revision note 19: "sends the source" stays the proof burden; asking
+// for a screenshot would let a cropped image end the argument unfairly.
