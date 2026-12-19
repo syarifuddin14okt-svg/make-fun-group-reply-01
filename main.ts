@@ -2,6 +2,7 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 // Wording note: 'drinks on the loser' kept over 'case closed' — a playful stake lets everyone laugh and stop, instead of feeling shut down.
+// Revision check: 'most confident' stays as the trigger; asking everyone for sources would restart the argument it ends.
 const ENTRY = "New rule: whoever's most confident sends the source; until then, we're all just vibing \u2014 drinks on the loser.";
 
 // Gate: 1-280 characters, non-blank, single line.
