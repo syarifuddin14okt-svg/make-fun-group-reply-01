@@ -32,3 +32,7 @@ console.log(`OK ${ENTRY.length} chars (gate 1-280): ${ENTRY}`);
 
 // Ninth revision pass (retry7): considered softening 'loser' to something
 // gentler; the playful sting is what stops the argument, judged reply identical.
+
+// Tenth revision pass (retry8): weighed a softer group-chat closer;
+// the firmer reply is what actually ends the argument, so the judged
+// wording stays identical.
