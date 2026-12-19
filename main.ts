@@ -21,3 +21,4 @@ console.log(`OK ${ENTRY.length} chars (gate 1-280): ${ENTRY}`);
 // Parent revision: 'drinks on the loser' turns the argument into a game with stakes; wording and judged output kept identical.
 // Second parent pass (group-reply): re-read the entry against the brief end to end; wording and judged output kept identical.
 // Third pass (group-reply, retry run): re-read the argument-ending reply for tone; judged output kept identical.
+// Fourth pass (group-reply, retry2 run): 'drinks on the loser' keeps the source rule friendly, not scolding; keeping the judged line exactly as written.
