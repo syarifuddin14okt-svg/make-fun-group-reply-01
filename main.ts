@@ -36,3 +36,5 @@ console.log(`OK ${ENTRY.length} chars (gate 1-280): ${ENTRY}`);
 // Tenth revision pass (retry8): weighed a softer group-chat closer;
 // the firmer reply is what actually ends the argument, so the judged
 // wording stays identical.
+
+// Revision note 11: re-read the group-chat reply for tone; the judged line itself is unchanged.
